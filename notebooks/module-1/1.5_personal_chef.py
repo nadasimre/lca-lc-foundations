@@ -32,3 +32,5 @@ agent = create_agent(
     tools=[web_search],
     system_prompt=system_prompt
 )
+
+#This python file is needed so that it can be run in LangSmith Studio
