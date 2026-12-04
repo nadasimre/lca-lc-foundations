@@ -12,6 +12,7 @@ mcp = FastMCP("mcp_server")
 
 tavily_client = TavilyClient()
 
+#THIS IS THE MCP SERVER, HERE ARE TOOLS, PROMPTS, RESOURCES.
 
 # Tool for searching the web
 @mcp.tool()
